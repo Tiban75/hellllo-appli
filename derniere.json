@@ -1,12 +1,12 @@
 {
-  "version": "0.39.8",
-  "fabrication": 51,
+  "version": "0.39.9",
+  "fabrication": 52,
   "hellllo": {
-    "fichier": "Hellllo-essai-0.39.8.apk",
-    "taille": 59442987
+    "fichier": "Hellllo-essai-0.39.9.apk",
+    "taille": 58510963
   },
   "junior": {
-    "fichier": "Hellllo-Junior-essai-0.39.8.apk",
-    "taille": 59474371
+    "fichier": "Hellllo-Junior-essai-0.39.9.apk",
+    "taille": 58544987
   }
 }
